@@ -1,0 +1,1 @@
+# slowbruteforcerfor4digitsnumbers
